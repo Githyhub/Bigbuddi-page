@@ -1,3 +1,3 @@
-# Zoombuddi-page
+# Big Buddi website
 
-GitHub Pages website for [ZoomBuddi](https://github.com/Githyhub/ZoomBuddi).
+Visit the [Big Buddi website](https://githyhub.github.io/Bigbuddi-page/) or view the [Bigbuddi application source](https://github.com/Githyhub/Bigbuddi).
